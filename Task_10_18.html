@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        div{
+            display: grid;
+            grid-template-columns: auto auto;
+            box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+            border-radius: 20px;
+            padding: 10px;
+            width: 90%;
+            cursor: pointer;
+        }
+        span{
+            grid-column: 1/3;
+            text-align: center;
+            font-size: x-large;
+        }
+        input[id="msg"]{
+            height: 64px;
+            
+        }
+        button{
+            grid-column: 1/3;
+            
+        }   
+        .yo:hover{
+            background-color: rgb(25, 95, 95);
+            color: antiquewhite;
+        }
+        @media screen and (min-width:1024px)  {
+            div{
+                width: 400px;
+            }            
+        }
+        @media screen and  (max-width:760px) {
+            div{
+                width: 100px;
+            }            
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form Card</title>
+</head>
+<body>
+    <div>
+        <span>Contact Us</span>
+        <label for="fname">Name</label>
+        <input type="text" class="yo" id="fname" name="name" placeholder="Enter your Name">
+        <label for="email">Email</label>
+        <input type="email" class="yo" id="email" name="email" placeholder="Enter your Mail ID">
+        <label for="pass">Password</label>
+        <input type="password" class="yo" id="pass" name="pass" placeholder="Enter your Password">
+        <label for="msg" >Message</label>
+        <input type="text" class="yo" id="msg" name="message" placeholder="Write Your Message Here">
+        <button>Submit</button>
+    </div>
+</body>
+</html>

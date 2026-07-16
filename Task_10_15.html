@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: aquamarine;
+        }
+        @media screen and (max-width: 760px){
+            div{
+                width: 100%;
+            }
+        }
+        @media screen and (max-width:1024px) and (min-width:760px) {
+            div{
+                width: 80%;
+            }
+        }
+        @media screen and (min-width:1024px){
+            div{
+                width: 60%;
+            }
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile First</title>
+</head>
+<body>
+    <div></div>
+</body>
+</html>
